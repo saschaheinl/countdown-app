@@ -1,0 +1,11 @@
+[00:00:00.651] Server  LOG      ✓ Ready in 450ms
+[00:00:13.064] Server  LOG      ✓ Compiled in 19ms
+[00:00:20.479] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:30.557] Server  LOG      ✓ Compiled in 14ms
+[00:01:38.810] Server  LOG      ✓ Compiled in 12ms
+[00:01:48.930] Server  ERROR    ⨯ ReferenceError: label is not defined
+[00:01:49.063] Browser ERROR   uncaughtError: ReferenceError: label is not defined
+[00:01:56.073] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:16.086] Server  LOG      ✓ Compiled in 8ms
+[00:04:24.038] Server  LOG      ✓ Compiled in 10ms
+[00:05:54.896] Server  LOG      ✓ Compiled in 15ms
